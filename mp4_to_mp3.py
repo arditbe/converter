@@ -220,7 +220,7 @@ def main():
 
     gui = not args.inputs
     if gui:
-        answer = ask_with_windows()acc
+        answer = ask_with_windows()
         if answer is None:
             print("Cancelled.")
             return finish(gui, 1)
